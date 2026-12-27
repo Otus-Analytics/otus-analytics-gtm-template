@@ -1,0 +1,5 @@
+homepage: "https://otusanalytics.com"
+documentation: "https://docs.otusanalytics.com/integrations/google-tag-manager"
+versions:
+  - sha: f23448eb365f2a275d858fb91e1734b277866252
+    changeNotes: Initial release.
